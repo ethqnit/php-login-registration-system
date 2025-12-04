@@ -21,6 +21,8 @@
   <i>The message that echoes through eternity</i>
 </div>
 
+<img src="https://github.com/ethqnit/php-login-registration-system/blob/main/Screenshot%202025-12-04%20012745.png?raw=true">
+
 <br>
 
 ## Features (Legendary Tier)
